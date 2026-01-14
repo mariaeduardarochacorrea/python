@@ -1,4 +1,4 @@
 n = input("Digite seu nome: ")
 
-i = input("Digite sua idade \n")
+i = int(input("Digite sua idade \n"))
 
